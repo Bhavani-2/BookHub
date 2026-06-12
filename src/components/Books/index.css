@@ -1,0 +1,106 @@
+.book-list {
+  display: flex;
+  flex-direction: row;
+  margin-right: 10px;
+  margin-bottom: 10px;
+  list-style-type: none;
+}
+.book-details-container {
+  display: flex;
+  flex-direction: column;
+  width: 146px;
+  height: 120px;
+  top: 197px;
+  left: 591px;
+  margin-left: 10px;
+  opacity: 1;
+  border-radius: 1px;
+}
+.rating-container {
+  display: flex;
+  flex-direction: row;
+}
+.book-cover-pic {
+  width: 133px;
+  height: 155px;
+  top: 197px;
+  left: 438px;
+
+  opacity: 1;
+  border-radius: 8px;
+}
+.book-title {
+  color: #334155;
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
+  font-size: 16px;
+  margin: 0px;
+  margin-bottom: 2px;
+  line-height: 24px;
+  letter-spacing: 0px;
+}
+.book-author-name {
+  font-family: Inter;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 14px;
+  color: #475569;
+  line-height: 16px;
+  letter-spacing: 0px;
+  margin: 2px;
+}
+.avg-para {
+  font-family: Inter;
+  font-weight: 500;
+  font-size: 12px;
+  color: #475569;
+  line-height: 16px;
+  letter-spacing: 0px;
+  margin: 0px;
+  margin-bottom: 2px;
+}
+.icon {
+  width: 16px;
+  height: 16px;
+  top: 277px;
+  left: 657px;
+
+  opacity: 1;
+  border-radius: 1px;
+  color: #fbbf24;
+}
+.rating {
+  font-family: HK Grotesk;
+  font-weight: 400;
+  font-size: 14px;
+  color: #334155;
+  line-height: 20px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  margin: 0px;
+  margin-bottom: 2px;
+}
+.status-para {
+  font-family: Inter;
+  font-weight: 500;
+  font-size: 12px;
+  color: #475569;
+  line-height: 16px;
+  letter-spacing: 0px;
+  margin: 0px;
+  margin-bottom: 2px;
+}
+.read-status-para {
+  color: #0284c7;
+  font-family: Inter;
+  font-weight: 500;
+  font-size: 12px;
+  margin: 0px;
+  line-height: 16px;
+  letter-spacing: 0px;
+  margin-bottom: 2px;
+}
+.status-container {
+  display: flex;
+}

@@ -1,0 +1,175 @@
+.react-slick-main-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 90vw;
+  height: 380px;
+  background-color: #ffffff;
+  border-radius: 16px;
+}
+
+.slick-container {
+  width: 90vw;
+  max-width: 1200px;
+  margin-top: 10px;
+}
+
+.logo-image {
+  margin: 0px 10px;
+  height: 100px;
+  width: 100px;
+}
+
+/* You can change the CSS color to style the Next and 
+Previous Arrow buttons according to your project */
+
+.slick-prev:before,
+.slick-next:before {
+  color: #949494;
+}
+.slick-item-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 80vw;
+}
+.slick-item-heading {
+  width: 195px;
+  height: 32px;
+  color: #1e293b;
+  font-weight: semi-bold;
+  font-size: 22px;
+}
+.slick-item-button {
+  height: 36px;
+  width: 104px;
+  border-radius: 4px;
+  background-color: #0284c7;
+  border: none;
+  color: #ffffff;
+  cursor: pointer;
+  outline: none;
+}
+.slick-item {
+  width: 280px;
+  height: 292px;
+
+  margin-right: 10px;
+  opacity: 1;
+  border-radius: 4px;
+}
+
+.logo-image {
+  width: 280px;
+  height: 224px;
+
+  opacity: 1;
+  border-radius: 4px;
+}
+.slick-item-autor-title-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.title {
+  font-size: 20px;
+  color: #334155;
+  margin-top: 5px;
+  margin-bottom: 0px;
+}
+.author {
+  font-size: 14px;
+  color: #64748b;
+}
+.failur-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.failure-img {
+  width: 346.9999084472656px;
+  height: 170.001708984375px;
+  top: 419px;
+  left: 547px;
+
+  opacity: 1;
+}
+.failure-para {
+  color: #475569;
+  font-family: Inter;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+
+  line-height: 24px;
+  letter-spacing: 0%;
+}
+.failure-button {
+  background-color: #0284c7;
+  cursor: pointer;
+  outline: none;
+  height: 32px;
+  opacity: 1;
+  border-radius: 8px;
+  gap: 5.33px;
+  padding-top: 8px;
+  padding-right: 16px;
+  padding-bottom: 8px;
+  padding-left: 16px;
+  border: none;
+  color: #ffffff;
+}
+@media screen and (max-width: 767px) {
+  .react-slick-main-container {
+    width: 90vw;
+    height: 300px;
+
+    opacity: 1;
+  }
+  .logo-image {
+    width: 226px;
+    height: 129px;
+    opacity: 1;
+    border-radius: 2px;
+  }
+  .slick-item-button {
+    display: none;
+  }
+  .title {
+    width: 64px;
+    height: 16px;
+    font-family: Inter;
+    font-weight: 600;
+    font-style: Semi Bold;
+    font-size: 12px;
+
+    line-height: 16px;
+    letter-spacing: 0px;
+    text-align: center;
+
+    opacity: 1;
+  }
+  .author {
+    width: 67px;
+    height: 12px;
+    font-family: Inter;
+    font-weight: 400;
+    font-size: 10px;
+
+    line-height: 12px;
+    letter-spacing: 0%;
+    text-align: center;
+
+    opacity: 1;
+  }
+  .slick-item {
+    margin-right: 5px;
+    height: 150px;
+  }
+  .slick-item-container {
+    width: 380px;
+  }
+}

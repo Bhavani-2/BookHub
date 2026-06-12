@@ -1,0 +1,223 @@
+.details-icons-main-container {
+  background-color: #f6f7fb;
+  height: 92vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.bookdetails-container {
+  min-width: 1140px;
+  border-radius: 5px;
+
+  background-color: #ffffff;
+  opacity: 1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 10px;
+}
+.img-details-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.book-details-img {
+  width: 235px;
+  height: 234px;
+  top: 217px;
+  left: 427px;
+  opacity: 1;
+  border-radius: 14.13px;
+}
+.details-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 303px;
+  height: 192px;
+
+  opacity: 1;
+  border-radius: 2px;
+  margin-left: 20px;
+}
+.book-detail-title {
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
+  font-size: 32px;
+  color: #334155;
+  line-height: 48px;
+  letter-spacing: 0px;
+  margin: 0px;
+}
+.book-details-author-name {
+  font-family: Inter;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 24px;
+  color: #475569;
+  line-height: 32px;
+  letter-spacing: 0px;
+  margin: 0px;
+  margin-bottom: 5px;
+}
+.details-avg-para {
+  font-family: Inter;
+  font-weight: 500;
+  font-size: 24px;
+  margin: 0px;
+  line-height: 32px;
+  letter-spacing: 0px;
+  color: #475569;
+}
+.detail-icon {
+  width: 32px;
+  height: 32px;
+  top: 370px;
+  left: 849px;
+  opacity: 1;
+  border-radius: 2px;
+  color: #fbbf24;
+  padding-left: 7px;
+  padding-right: 3px;
+}
+.detial-rating {
+  font-family: HK Grotesk;
+  font-weight: 400;
+  font-size: 24px;
+  color: #334155;
+  line-height: 32px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  margin: 0px;
+}
+.detail-status-para {
+  font-family: Inter;
+  font-weight: 500;
+  font-size: 24px;
+  color: #475569;
+  line-height: 32px;
+  letter-spacing: 0px;
+  margin: 0px;
+  padding-right: 7px;
+}
+.details-read-status-para {
+  font-family: Inter;
+  font-weight: 500;
+  font-size: 24px;
+  color: #0284c7;
+  line-height: 32px;
+  letter-spacing: 0px;
+  margin: 0px;
+}
+.detail-status-container {
+  display: flex;
+  flex-direction: row;
+  margin-top: 5px;
+}
+.hr-line {
+  width: 1012px;
+  height: 0px;
+  top: 523px;
+  left: 214px;
+
+  opacity: 1;
+  border-width: 1px;
+
+  color: #94a3b8;
+}
+.details-author-book-container {
+  display: flex;
+  flex-direction: column;
+  width: 1012px;
+}
+.about-heading {
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
+  font-size: 24px;
+  color: #334155;
+  line-height: 32px;
+  letter-spacing: 0px;
+  margin: 0px;
+  height: 32px;
+  top: 555px;
+  left: 214px;
+
+  opacity: 1;
+}
+.about-para {
+  font-family: Inter;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  color: #475569;
+  line-height: 28px;
+  letter-spacing: 0px;
+}
+
+@media screen and (max-width: 767px) {
+  .bookdetails-container {
+    background-color: transparent;
+  }
+  .img-details-container {
+    display: flex;
+    flex-direction: column;
+  }
+  .book-details-img {
+    width: 235px;
+    height: 274px;
+
+    opacity: 1;
+    border-radius: 12px;
+  }
+  .details-container {
+    width: 205px;
+    height: 128px;
+
+    opacity: 1;
+    border-radius: 1.5px;
+    margin-left: 0px;
+  }
+  .book-detail-title {
+    font-family: Inter;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0px;
+  }
+  .book-details-author-name {
+    font-family: Inter;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 20px;
+
+    line-height: 24px;
+    letter-spacing: 0px;
+  }
+  .rating-container {
+    height: 24px;
+
+    opacity: 1;
+    border-radius: 1.5px;
+  }
+  .detail-status-container {
+    width: 205px;
+    height: 24px;
+
+    opacity: 1;
+  }
+  .hr-line {
+    width: 312px;
+    height: 0px;
+    border: 0.5px solid #94a3b8;
+    opacity: 1;
+    border-width: 0.5px;
+  }
+  .details-author-book-container {
+    width: 70vw;
+  }
+}

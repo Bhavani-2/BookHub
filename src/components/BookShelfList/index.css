@@ -1,0 +1,59 @@
+.list {
+  list-style-type: none;
+  margin-bottom: 8px;
+}
+.menu-button {
+  border: none;
+  background-color: transparent;
+  color: #475569;
+  cursor: pointer;
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0px;
+}
+.change-color {
+  border: none;
+  background-color: transparent;
+  color: #0284c7;
+  cursor: pointer;
+  font-family: Inter;
+  font-weight: 600;
+  font-style: Semi Bold;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0px;
+}
+@media screen and (max-width: 767px) {
+  .change-color {
+    border: none;
+    background-color: #0284c7;
+    color: #ffffff;
+    cursor: pointer;
+    font-family: Inter;
+    font-weight: 600;
+    font-size: 16px;
+
+    letter-spacing: 0px;
+    border-radius: 5px;
+    height: 24px;
+    margin-right: 10px;
+  }
+  .menu-button {
+    background-color: transparent;
+    border: 1px solid #0284c7;
+    color: #0284c7;
+    cursor: pointer;
+    font-family: Inter;
+    font-weight: 600;
+    font-style: Semi Bold;
+    font-size: 16px;
+
+    letter-spacing: 0px;
+    border-radius: 5px;
+    height: 24px;
+    margin-right: 10px;
+  }
+}

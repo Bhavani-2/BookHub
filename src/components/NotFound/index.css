@@ -1,0 +1,56 @@
+.notfound-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.not-found-img {
+  width: 448px;
+  height: 300px;
+  top: 244px;
+  left: 496px;
+  margin-bottom: 2px;
+  opacity: 1;
+}
+.not-found-button {
+  background-color: #0284c7;
+  color: #ffffff;
+  width: 164px;
+  height: 48px;
+  border: none;
+  opacity: 1;
+  border-radius: 12px;
+  gap: 8px;
+  padding-top: 12px;
+  padding-right: 24px;
+  padding-bottom: 12px;
+  padding-left: 24px;
+  margin-bottom: 2px;
+  cursor: pointer;
+  outline: none;
+}
+.not-found-para {
+  font-family: Inter;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 20px;
+  color: #475569;
+  line-height: 32px;
+  letter-spacing: 0%;
+  text-align: center;
+  margin: 0px;
+  margin-bottom: 2px;
+}
+.not-found-heading {
+  font-family: Inter;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 32px;
+  color: #334155;
+  line-height: 48px;
+  letter-spacing: 0%;
+  text-align: center;
+  margin: 0px;
+  margin-bottom: 2px;
+}
